@@ -34,7 +34,14 @@ classifiers = [
   "Operating System :: POSIX :: Linux",
   "Programming Language :: Python :: 3 :: Only",
   "Programming Language :: Python :: 3",
+<<<<<<< before updating
+=======
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+>>>>>>> after updating
   "Programming Language :: Python :: 3.14",
+  "Programming Language :: Python :: 3.15",
   "Programming Language :: Python :: Implementation :: CPython",
   "Programming Language :: Python",
   "Topic :: Internet",
@@ -43,7 +50,11 @@ classifiers = [
   "Topic :: Utilities",
   "Topic :: Terminals",
 ]
+<<<<<<< before updating
 requires-python = ">=3.14"
+=======
+requires-python = ">=3.11"
+>>>>>>> after updating
 # The enabled component's runtime deps live here, not in an optional extra: a
 # selected component is chosen at generation time and ``__main__`` imports it
 # unconditionally (see the CLI > GUI > TUI > web > MCP > worker precedence
@@ -411,7 +422,11 @@ output-format = "full"
 preview = true
 show-fixes = true
 src = ["src", "tests", "docs/examples"]
+<<<<<<< before updating
 target-version = "py314"
+=======
+target-version = "py311"
+>>>>>>> after updating
 unsafe-fixes = true
 
 
@@ -532,13 +547,18 @@ files = ["src", "docs/examples"]
 # reject the Windows-only ctypes.windll branch.
 platform = "linux"
 pretty = true
+<<<<<<< before updating
 python_version = "3.14"
+=======
+python_version = "3.11"
+>>>>>>> after updating
 strict = true
 
 
 [tool.basedpyright]
 exclude = [".venv"]
 include = ["src/ocom", "docs/examples"]
+<<<<<<< before updating
 # See [tool.mypy].platform — pin the platform for cross-OS-consistent analysis.
 pythonPlatform = "Linux"
 pythonVersion = "3.14"
@@ -547,6 +567,9 @@ pythonVersion = "3.14"
 # are intentionally discarded. Assigning every one to `_` is noise, not quality,
 # in a framework UI app, so this one rule is relaxed here rather than in source.
 reportUnusedCallResult = false
+=======
+pythonVersion = "3.11"
+>>>>>>> after updating
 venv = ".venv"
 # venvPath is the directory *containing* the venv, not the venv itself; ".venv"
 # here would make basedpyright look for ".venv/.venv". Use "." so both the venv
@@ -560,9 +583,13 @@ respect-ignore-files = false
 
 
 [tool.ty.environment]
+<<<<<<< before updating
 # See [tool.mypy].platform — pin the platform for cross-OS-consistent analysis.
 python-platform = "linux"
 python-version = "3.14"
+=======
+python-version = "3.11"
+>>>>>>> after updating
 
 
 [tool.ty.terminal]
@@ -570,9 +597,13 @@ error-on-warning = true
 
 
 [tool.pyrefly]
+<<<<<<< before updating
 # See [tool.mypy].platform — pin the platform for cross-OS-consistent analysis.
 python-platform = "linux"
 python-version = "3.14"
+=======
+python-version = "3.11"
+>>>>>>> after updating
 project-includes = ["src", "docs/examples"]
 
 [tool.pylint.main]
@@ -654,7 +685,14 @@ env_list = [
   # so run them in the default CI ``tox run`` invocation.
   "docs-doctest",
   "cli",
+  "3.15",
   "3.14",
+<<<<<<< before updating
+=======
+  "3.13",
+  "3.12",
+  "3.11",
+>>>>>>> after updating
 ]
 requires = ["tox>=4"]
 
@@ -693,7 +731,11 @@ runner = "uv-venv-lock-runner"
 
 
 [tool.tox.env.style]
+<<<<<<< before updating
 base_python = ["3.14"]
+=======
+base_python = ["3.11"]
+>>>>>>> after updating
 commands = [
   [
     "ruff",
@@ -709,7 +751,16 @@ commands = [
   [
     "mypy",
     "--python-version",
+<<<<<<< before updating
     "3.14",
+=======
+    "3.11",
+  ],
+  [
+    "mypy",
+    "--python-version",
+    "3.15",
+>>>>>>> after updating
   ],
   # Style runs once on Linux, so explicitly sweep platform-gated branches that
   # mypy would otherwise prune as unreachable on the host platform.

@@ -198,9 +198,13 @@ password prompt appears immediately; on Windows the connection starts automatica
 [general]
 auto_connect = true
 
+<<<<<<< before updating
 [openvpn]
 default_config = "~/.openvpn/my-server.ovpn"
 ```
+=======
+Generated from [copier-pyproject](https://github.com/hasansezertasan/copier-pyproject).
+>>>>>>> after updating
 
 Configuration is validated with Pydantic, so out-of-range values (e.g. an invalid
 `dns_mode` or a `port` outside 1–65535) are rejected at load time. Settings come from

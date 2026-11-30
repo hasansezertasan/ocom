@@ -64,6 +64,17 @@ _PRESERVE_FAILED_MSG = (
     "a site that would delete it from gh-pages"
 )
 
+<<<<<<< before updating
+=======
+# Raised on an interpreter too old for tarfile's safe extraction filter. The
+# filter landed in 3.12 and was backported to the 3.11.4 security
+# release, so only a long-unpatched 3.11.x reaches this.
+_NO_TAR_FILTER_MSG = (
+    "this interpreter predates tarfile's `data` extraction filter; upgrade to "
+    "Python 3.11.4+ (or 3.12+) to build the versioned docs site"
+)
+
+>>>>>>> after updating
 _REDIRECT_HTML = """<!DOCTYPE html>
 <html lang="en">
   <head>
