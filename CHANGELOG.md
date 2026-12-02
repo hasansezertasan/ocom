@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.2.0](https://github.com/hasansezertasan/ocom/compare/v0.1.3...v0.2.0) (2026-12-02)
+
+
+### 🚀 Features
+
+* support Python 3.15 ([#268](https://github.com/hasansezertasan/ocom/issues/268)) ([005ce14](https://github.com/hasansezertasan/ocom/commit/005ce142c71d9bfc3f8584175b304f55bc989c18))
+
+
+### 🐛 Bug Fixes
+
+* **hooks:** run prek hook environments on python 3.14 ([#250](https://github.com/hasansezertasan/ocom/issues/250)) ([fce7d83](https://github.com/hasansezertasan/ocom/commit/fce7d839170760e248bb841222dd33900740fee7))
+
 ## [0.1.3](https://github.com/hasansezertasan/ocom/compare/v0.1.2...v0.1.3) (2026-09-30)
 
 
